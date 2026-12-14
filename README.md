@@ -1,47 +1,51 @@
 
 # Ajey Amreesh
 
-### AI Automation Developer | Workflow Automation | AI Agents | API Integrations
+### AI Automation Developer | AI Agents | Workflow Engineering | API & System Integrations
 
+I design and build intelligent automation systems, AI-powered applications, and connected workflows that transform complex processes into efficient, reliable solutions.
 
-I design and build intelligent automation workflows, AI-powered systems, and connected solutions that simplify complex processes and reduce repetitive work.
+My work combines AI capabilities, workflow engineering, application integrations, and data infrastructure to develop systems that automate operations, streamline information flow, and solve practical challenges.
 
-My approach goes beyond connecting applications. I focus on understanding requirements, designing structured workflows, integrating systems, and building reliable solutions that solve practical problems.
+I approach every solution by understanding the requirements, designing the architecture, selecting the right technologies, and connecting the components into a cohesive system.
 
 ## 🛠️ Tools, Technologies & Technical Ecosystem
 
-I work across a broad and evolving ecosystem of AI technologies, automation platforms, development tools, databases, and external services. My approach is platform-independent, focusing on selecting and integrating the right technologies to build intelligent, reliable, and scalable solutions.
+I work across a diverse and evolving technology ecosystem, combining AI platforms, automation frameworks, development technologies, databases, and external services. My approach is platform-independent, allowing me to adapt the technical stack to the requirements of each solution.
 
-**AI & LLM Engineering**
+**LLMs & Intelligent Systems**
 
-Large Language Models (LLMs) · LLM Integrations · AI Agents · Multi-Agent Systems · Retrieval-Augmented Generation (RAG) · Embeddings · Text Chunking · Semantic Search · Prompt Engineering · Structured AI Outputs · Intent Recognition
+OpenAI · Hugging Face · Large Language Models (LLMs) · LLM Integrations · AI Agents · Multi-Agent Systems · Retrieval-Augmented Generation (RAG) · Embeddings · Text Chunking · Vector Search · Semantic Search · Prompt Engineering · Intent Recognition · Structured AI Outputs
 
 **Automation & Workflow Engineering**
 
-n8n · Make · Zapier · Pipedream · Pabbly Connect · Integrately · Gumloop · Retool · Workflow Orchestration · Event-Driven Automation
+n8n · Make · Zapier · Pipedream · Pabbly Connect · Integrately · Gumloop · Retool · Workflow Orchestration · Event-Driven Automation · Modular Workflow Architecture
 
 **Databases & Data Infrastructure**
 
-PostgreSQL · Supabase · Airtable · Google Sheets · Database Integration · Data Modelling · Data Processing
+PostgreSQL · Supabase · Pinecone · Airtable · Google Sheets · Relational Databases · Vector Databases · Database Architecture · Data Modelling · Database Integrations
 
 **Development & Technical Integration**
 
-JavaScript · REST APIs · Webhooks · JSON · HTTP Requests · API Authentication · Application Integration · Error Handling
+JavaScript · REST APIs · Webhooks · JSON · HTTP Requests · API Authentication · API Integrations · Application Integration · Custom Code · Error Handling
 
-**External Platforms & Services**
+**Applications & Platform Integrations**
 
-OpenRouter · Telegram Bot API · TMDB API · Google Workspace · Notion · Slack · External APIs and Third-Party Services
+Google Workspace · Notion · Telegram · Third-Party SaaS Integrations · External Applications & API Ecosystems
 
-I continuously explore emerging technologies and integration possibilities, adapting the architecture and technical stack to the specific requirements of each solution.
+I continuously explore and work with evolving technologies, selecting the right combination of tools and approaches based on the complexity and requirements of each project.
 
 ## 🚀 What You'll Find Here
 
-- Technical project documentation
-- Workflow architecture and system designs
-- Automation demonstrations
-- Selected implementation examples
-- Project walkthroughs and technical explanations
+- AI-powered applications and intelligent automation systems
+- Workflow architectures and system design
+- API integrations and connected applications
+- Technical documentation and implementation details
+- Project demonstrations and practical use cases
+- Selected code examples and automation workflows
 
 ## 💡 My Approach
 
-I focus on building practical, maintainable automation systems that connect technologies, simplify complex processes, and bring real value to the way people and teams work.
+I believe effective automation goes beyond connecting tools. It requires understanding how systems interact, designing logical architectures, handling complexity, and building solutions that work reliably.
+
+My focus is on combining the right technologies to turn challenging requirements into practical, maintainable, and scalable systems.
