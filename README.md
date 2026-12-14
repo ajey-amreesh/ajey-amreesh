@@ -8,24 +8,31 @@ I design and build intelligent automation workflows, AI-powered systems, and con
 
 My approach goes beyond connecting applications. I focus on understanding requirements, designing structured workflows, integrating systems, and building reliable solutions that solve practical problems.
 
-## ⚙️ Tools, Technologies & Ecosystem
+## 🛠️ Tools, Technologies & Technical Ecosystem
 
-I work across a broad and evolving ecosystem of automation platforms, development technologies, APIs, databases, and external applications. I choose the tools and integrations that best fit the requirements of each solution rather than relying on a single platform.
+I work across a broad and evolving ecosystem of AI technologies, automation platforms, development tools, databases, and external services. My approach is platform-independent, focusing on selecting and integrating the right technologies to build intelligent, reliable, and scalable solutions.
 
-**Automation Platforms**
+**AI & LLM Engineering**
 
-n8n · Make · Zapier · Pipedream · Pabbly Connect · Integrately · Gumloop · Retool
+Large Language Models (LLMs) · LLM Integrations · AI Agents · Multi-Agent Systems · Retrieval-Augmented Generation (RAG) · Embeddings · Text Chunking · Semantic Search · Prompt Engineering · Structured AI Outputs · Intent Recognition
+
+**Automation & Workflow Engineering**
+
+n8n · Make · Zapier · Pipedream · Pabbly Connect · Integrately · Gumloop · Retool · Workflow Orchestration · Event-Driven Automation
+
+**Databases & Data Infrastructure**
+
+PostgreSQL · Supabase · Airtable · Google Sheets · Database Integration · Data Modelling · Data Processing
 
 **Development & Technical Integration**
 
-JavaScript · REST APIs · Webhooks · JSON · HTTP Requests · API Authentication · Data Transformation · Data Validation · Error Handling · Application Integration
+JavaScript · REST APIs · Webhooks · JSON · HTTP Requests · API Authentication · Application Integration · Error Handling
 
-**Applications, Databases & External Services**
+**External Platforms & Services**
 
-Airtable · Google Sheets · Google Docs · Google Drive · Notion · Telegram Bot API · TMDB API · OpenRouter API · Slack · Email Services
+OpenRouter · Telegram Bot API · TMDB API · Google Workspace · Notion · Slack · External APIs and Third-Party Services
 
-I continuously explore new platforms and technologies, adapting the technical approach to the requirements of each project.
-
+I continuously explore emerging technologies and integration possibilities, adapting the architecture and technical stack to the specific requirements of each solution.
 
 ## 🚀 What You'll Find Here
 
